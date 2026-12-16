@@ -92,7 +92,7 @@ if uploaded_file is not None:
 
     if max_conf < conf_thresh or entropy > entropy_thresh:
         st.warning(
-            f"**UNCERTAIN / OUT-OF-SCOPE — DEFER TO RADIOLOGIST** | "
+            f"**UNCERTAIN / OUT-OF-SCOPE - DEFER TO RADIOLOGIST** | "
             f"Max Confidence: `{max_conf*100:.1f}%` (Threshold: `{conf_thresh*100:.0f}%`) | "
             f"Shannon Entropy: `{entropy:.3f}`"
         )
