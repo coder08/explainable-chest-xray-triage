@@ -47,15 +47,26 @@ def generate_gradcam(input_tensor, class_idx):
 
 st.title("Explainable Chest X-Ray Triage (DenseNet-121 + Focal Loss + Grad-CAM)")
 st.markdown(
-    "Safety-first clinical triage prototype trained on **Normal**, **Pneumonia**, and **Tuberculosis** "
-    "radiographs using Multi-Class Focal Loss (`γ = 2.0`) and a Shannon-entropy deferral gate. "
-    "*Research prototype only — not a substitute for clinical diagnosis.*"
+    "Safety-first clinical triage prototype trained exclusively on frontal chest X-rays across **Normal**, **Pneumonia**, "
+    "and **Tuberculosis** using Multi-Class Focal Loss (`γ = 2.0`) and a Shannon-entropy deferral gate. "
+    "*Caution: Research prototype only. Please, do not use this work to substitute for professional medical diagnosis.*"
 )
 
 with st.sidebar:
+    dark_mode = st.toggle("🌙 Dark Mode", value=False)
+    if dark_mode:
+        st.markdown("""
+        <style>
+            .stApp { background-color: #0e1117; color: #fafafa; }
+            section[data-testid="stSidebar"] { background-color: #161b22; color: #fafafa; }
+            .stApp p, .stApp h1, .stApp h2, .stApp h3, .stApp label, .stApp span { color: #fafafa !important; }
+        </style>
+        """, unsafe_allow_html=True)
+
     st.header("Safety Gate Controls")
     conf_thresh = st.slider("Min Confidence Threshold", 0.50, 0.95, 0.75, 0.05)
     entropy_thresh = st.slider("Max Shannon Entropy Gate", 0.30, 1.10, 0.75, 0.05)
+
 
 uploaded_file = st.file_uploader("Upload a Frontal Chest X-Ray (.jpg / .png)", type=["jpg", "jpeg", "png"])
 
