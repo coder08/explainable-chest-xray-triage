@@ -53,13 +53,18 @@ st.markdown(
 )
 
 with st.sidebar:
-    dark_mode = st.toggle("🌙 Dark Mode", value=False)
+        dark_mode = st.toggle("🌙 Dark Mode", value=False)
     if dark_mode:
         st.markdown("""
         <style>
-            .stApp { background-color: #0e1117; color: #fafafa; }
-            section[data-testid="stSidebar"] { background-color: #161b22; color: #fafafa; }
-            .stApp p, .stApp h1, .stApp h2, .stApp h3, .stApp label, .stApp span { color: #fafafa !important; }
+            .stApp, header[data-testid="stHeader"] { background-color: #0e1117 !important; color: #fafafa !important; }
+            section[data-testid="stSidebar"] { background-color: #161b22 !important; color: #fafafa !important; }
+            .stApp p, .stApp h1, .stApp h2, .stApp h3, .stApp label, .stApp span, .stApp small { color: #fafafa !important; }
+            [data-testid="stFileUploaderDropzone"] { background-color: #161b22 !important; border: 1px dashed #4a5568 !important; color: #fafafa !important; }
+            [data-testid="stFileUploaderDropzone"] button { background-color: #21262d !important; color: #fafafa !important; border: 1px solid #4a5568 !important; }
+            [data-testid="stFileUploaderFile"] { background-color: #161b22 !important; color: #fafafa !important; }
+            div[data-testid="stAlert"] { background-color: #16241d !important; border: 1px solid #2ea043 !important; }
+            code { background-color: #21262d !important; color: #79c0ff !important; }
         </style>
         """, unsafe_allow_html=True)
 
