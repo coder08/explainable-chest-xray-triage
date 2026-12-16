@@ -1,4 +1,11 @@
 # Explainable Multi-Class Chest X-Ray Triage with Focal Loss & Grad-CAM
+[![Live Clinical Triage App](https://shields.io🚀_Launch_Live_Web_App-Streamlit-FF4B4B?style=for-the-badge)](https://streamlit.app)
+
+> **Interactive Web Application:** Test the model directly in your browser at **[explainable-chest-xray-triage.streamlit.app](https://streamlit.app)** — upload any frontal chest radiograph (`.jpg`/`.png`) to inspect real-time class probabilities, Grad-CAM lung saliency heatmaps, and the Shannon-entropy safety deferral gate.
+
+### Live Application Preview (Safety-Gated Triage & Grad-CAM Output)
+![Live App Header and Safety Gate](streamlit_demo_header.png)
+![Grad-CAM Saliency Map and Probability Breakdown](streamlit_demo_probs.png)
 
 *Please, I beg you, do not use this tool to diagnose, rule out, or manage any medical condition. I made this strictly for research and educative use only.*
 
