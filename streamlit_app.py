@@ -53,7 +53,7 @@ st.markdown(
 )
 
 with st.sidebar:
-        dark_mode = st.toggle("🌙 Dark Mode", value=False)
+    dark_mode = st.toggle("🌙 Dark Mode", value=False)
     if dark_mode:
         st.markdown("""
         <style>
