@@ -63,7 +63,7 @@ with st.sidebar:
             [data-testid="stFileUploaderDropzone"] { background-color: #161b22 !important; border: 1px dashed #4a5568 !important; color: #fafafa !important; }
             [data-testid="stFileUploaderDropzone"] button { background-color: #21262d !important; color: #fafafa !important; border: 1px solid #4a5568 !important; }
             [data-testid="stFileUploaderFile"] { background-color: #161b22 !important; color: #fafafa !important; }
-            div[data-testid="stAlert"] { background-color: #16241d !important; border: 1px solid #2ea043 !important; }
+            div[data-testid="stAlert"], div[role="alert"] { background-color: #16241d !important; border: 1px solid #2ea043 !important; color: #fafafa !important; }
             code { background-color: #21262d !important; color: #79c0ff !important; }
         </style>
         """, unsafe_allow_html=True)
